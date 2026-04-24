@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# --- uv ---
+# 保留 uv.lock，用于复现依赖
+.uv-cache/
+
+# --- 抓包数据（含真实 IP / 域名，按需自行采集，不入库） ---
+*.pcap
+*.pcapng
+
+# --- 实验六：HTTP 还原结果（来自真实抓包内容） ---
+exp6/extracted/
+
+# --- 实验七：自动生成的特征数据 ---
+exp7/features.csv
+exp7/confusion.png
+
+# --- 中间产物 / 日志 ---
+*.log
+*.tmp
+exp2/pcap_summary.txt
+exp2/task1.log
+exp3/compare.txt
+exp3/mapping.txt
+exp3/verify.txt
+exp4/flows.csv
+exp4/summary.txt
+exp5/sampling_stats.txt
+exp6/report.txt
+exp7/classification.txt
+
+# --- 截图（个人 host 截图，按需自行重新截取） ---
+# 如要保留示意图，可注释掉下面两行
+# *.jpg
+# *.png
+
+# --- 编辑器 ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- 个人化报告产物（最终 docx）---
+# 由 build_report.py 生成，避免把署名后的成品入库
+实验*.docx
+3250809014-*.docx
+
+# --- 课程提供的题目 PDF / 模板 ---
+# 课件原件不放仓库，避免版权问题
+*.pdf
+学号-姓名-实验名称.doc
+实验*：*.docx

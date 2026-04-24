@@ -1,0 +1,10 @@
+[project]
+name = "exp4"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.4",
+    "python-docx>=1.2.0",
+    "scapy>=2.7.0",
+]
